@@ -1,0 +1,32 @@
+AQUÍ VAN LAS FOTOS DE LAS MASCOTAS
+
+(Ya están puestas rocky.jpg, bruno.jpg y felix.jpg. Faltan las demás.)
+
+Guarda cada foto en esta carpeta con el nombre de la mascota en minúsculas, sin tildes y en .jpg.
+Mientras no esté la foto, la página muestra la imagen de acuarela.
+
+Mascotas en tratamiento (las primeras que se ven):
+  - Rocky  ->  rocky.jpg
+  - Bruno  ->  bruno.jpg
+  - Félix  ->  felix.jpg
+
+Demás mascotas:
+  - Max  ->  max.jpg
+  - Nala  ->  nala.jpg
+  - Toby  ->  toby.jpg
+  - Kira  ->  kira.jpg
+  - Simba  ->  simba.jpg
+  - Mía  ->  mia.jpg
+  - Cleo  ->  cleo.jpg
+  - Gala  ->  gala.jpg
+  - Pelusa  ->  pelusa.jpg
+  - Coco  ->  coco.jpg
+  - Nico  ->  nico.jpg
+  - Chispa  ->  chispa.jpg
+  - Tigre  ->  tigre.jpg
+  - Perla  ->  perla.jpg
+  - Greta  ->  greta.jpg
+
+Tamaño recomendado: cuadrada o 4:3, de unos 600 px, menos de 300 KB.
+
+Si una mascota no tiene foto, la página muestra una carita de perro o de gato según su especie.

@@ -1,0 +1,7 @@
+VIDEOS DE PRESENTACIÓN DE LOS RESCATISTAS
+
+Guarda aquí el video (.mp4) y, si quieres, una imagen de portada con el mismo nombre en .jpg.
+Luego pon la ruta en el campo video del rescatista, al inicio de script.js. Ejemplo:
+  video:'imagenes/videos/presentacion-tatiana.mp4'
+También sirve un enlace de YouTube.
+Ya está puesto el video de Tatiana Moreno (rescate de gatos).
