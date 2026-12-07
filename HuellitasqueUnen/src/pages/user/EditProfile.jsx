@@ -1,5 +1,5 @@
 import { useState } from "react"
-import api from "../services/api"
+import api from "../../services/api"
 import { Form, Button, Container, Image } from "react-bootstrap"
 import { useNavigate } from "react-router-dom"
 
